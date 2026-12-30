@@ -38,7 +38,7 @@ As a Computer Science & Engineering student and an Flutter Developer, I speciali
 
 ### 📄 Resume & Portfolio
 - 📑 [**View My Professional Resume**](https://github.com/Marjan-maxa/My-Resume.git)
-- 🌐 [**Visit My Portfolio**]([https://marjan-maxa.github.io/My-Portfollio/](https://marjanport-7gfue4np.manus.space/#contact))
+- 🌐 [**Visit My Portfolio**](https://marjanport-7gfue4np.manus.space/#contact)
 
 ### 📫 Contact Me
 - 📧 **Email:** boktimd95@gmail.com
